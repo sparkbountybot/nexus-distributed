@@ -1,0 +1,11 @@
+# Runtime / generated files
+.nexus/config.json
+logs/
+tasks/queue.json
+tasks/running.json
+tasks/results.json
+
+# Virtual env
+.venv/
+__pycache__/
+*.pyc

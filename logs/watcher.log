@@ -1,0 +1,6 @@
+2026-12-15 15:28:04,432 [INFO] Task watcher started (machine: 2058a49c-7311-4a51-8444-d58f33771667)
+2026-12-15 15:28:04,432 [INFO] Found 1 tasks in queue
+2026-12-15 15:28:04,433 [INFO] Claimed task task-001-demo
+2026-12-15 15:28:04,433 [INFO] Executing task task-001-demo (python): print('Hello from NexusDistributed node')
+2026-12-15 15:28:04,446 [INFO] Task task-001-demo completed: success
+2026-12-15 15:28:04,446 [INFO] Syncing results to network...

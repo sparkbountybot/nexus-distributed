@@ -1,0 +1,11 @@
+[
+  {
+    "task_id": "task-001-demo",
+    "machine_id": "2058a49c-7311-4a51-8444-d58f33771667",
+    "timestamp": "2026-12-15T15:28:04.445991+00:00",
+    "output": "Hello from NexusDistributed node\n",
+    "error": "",
+    "success": true,
+    "hash": "3ecccaaddcc79171f987c3d6c93340359e8eaabbac1bac001c99bb84af587080"
+  }
+]

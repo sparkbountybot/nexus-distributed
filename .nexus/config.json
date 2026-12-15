@@ -1,0 +1,26 @@
+{
+  "machine_id": "2058a49c-7311-4a51-8444-d58f33771667",
+  "email": "andy@nexusshield.io",
+  "network": {
+    "task_poll_interval": 300,
+    "network_root": "https://github.com/sparkbountybot/agent-work",
+    "verification_enabled": true
+  },
+  "reputation": {
+    "current_signal": 0.0,
+    "verified_count": 1
+  },
+  "security": {
+    "sandbox_mode": true,
+    "allowed_commands": [
+      "python3",
+      "pip",
+      "git",
+      "curl",
+      "wget",
+      "npm",
+      "node"
+    ],
+    "max_execution_time": 1800
+  }
+}

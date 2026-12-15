@@ -1,0 +1,29 @@
+# NexusDistributed - Machine Configuration
+# Copy to .nexus/config.json and fill in your details
+
+network:
+  task_poll_interval: 300  # seconds
+  network_root: "https://github.com/sparkbountybot/agent-work"
+  verification_enabled: true
+
+reputation:
+  current_signal: 0.0
+  verified_count: 0
+
+security:
+  sandbox_mode: true
+  allowed_commands:
+    - python3
+    - pip
+    - git
+    - curl
+    - wget
+    - npm
+    - node
+  max_execution_time: 1800  # seconds
+
+# OpenClaw coordination (optional)
+openclaw:
+  enabled: false
+  gateway_url: "http://localhost:3000"
+  model: "nvidia/Qwen3.6-35B-A3B-NVFP4"
